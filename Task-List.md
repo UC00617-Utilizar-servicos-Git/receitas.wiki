@@ -1,3 +1,3 @@
 - [x] #739
-- [ ] Add receita 1
+- [x] Add receita 1
 - [ ] Add receita 2
